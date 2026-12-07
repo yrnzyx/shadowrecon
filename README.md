@@ -20,8 +20,8 @@ Toolkit Python berbasis CLI untuk Open Source Intelligence (OSINT), reconnaissan
 ## Instalasi
 
 ```bash
-git clone https://github.com/yrnzyx/ShadowReconn.git
-cd ShadowReconn
+git clone https://github.com/yrnzyx/shadowrecon.git
+cd shadowrecon
 python -m venv venv
 ```
 
