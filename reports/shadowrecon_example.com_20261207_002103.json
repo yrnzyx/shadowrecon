@@ -1,0 +1,85 @@
+{
+  "tool": "ShadowRecon OSINT",
+  "target": "example.com",
+  "timestamp": "2026-12-07 00:21:03 UTC",
+  "overall_risk": "INFO",
+  "findings": [],
+  "recommendations": [
+    "Pertahankan pemantauan berkala dan patch keamanan secara rutin."
+  ],
+  "modules": {
+    "target_validation": {
+      "status": "ok",
+      "data": {
+        "raw": "example.com",
+        "type": "domain",
+        "normalized": "example.com",
+        "host": "example.com"
+      },
+      "findings": [],
+      "errors": []
+    },
+    "ip_intel": {
+      "module": "ip_intel",
+      "target": "example.com",
+      "status": "error",
+      "data": {},
+      "findings": [],
+      "errors": [
+        "boom"
+      ]
+    },
+    "domain_intel": {
+      "status": "ok",
+      "data": {},
+      "findings": [],
+      "errors": []
+    },
+    "dns_lookup": {
+      "status": "ok",
+      "data": {
+        "records": {}
+      },
+      "findings": [],
+      "errors": []
+    },
+    "subdomain": {
+      "status": "ok",
+      "data": {},
+      "findings": [],
+      "errors": []
+    },
+    "http_analyzer": {
+      "status": "ok",
+      "data": {
+        "security_headers": {}
+      },
+      "findings": [],
+      "errors": []
+    },
+    "tech_detector": {
+      "status": "ok",
+      "data": {},
+      "findings": [],
+      "errors": []
+    },
+    "ssl_analyzer": {
+      "status": "ok",
+      "data": {},
+      "findings": [],
+      "errors": []
+    },
+    "security_headers": {
+      "module": "security_headers",
+      "target": "example.com",
+      "status": "skipped",
+      "data": {
+        "security_headers": {}
+      },
+      "findings": [],
+      "errors": [
+        "Data HTTP tidak tersedia untuk analisis header."
+      ]
+    }
+  }
+}

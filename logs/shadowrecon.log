@@ -1,0 +1,36 @@
+2026-12-07 07:21:03 | WARNING  | shadowrecon.ssl_analyzer | SSL connection failed for example.com:443 - refused
+2026-12-07 07:21:03 | ERROR    | shadowrecon.scanner | Step 2. IP Intelligence failed: boom
+Traceback (most recent call last):
+  File "C:\Users\User\OneDrive\Documents\ShadowRecon OSINT\shadowrecon\core\scanner.py", line 98, in run_full_recon
+    res = fn()
+  File "C:\Users\User\OneDrive\Documents\ShadowRecon OSINT\shadowrecon\core\scanner.py", line 70, in <lambda>
+    ("2. IP Intelligence", "ip_intel", lambda: analyze_ip(host, config=config)),
+                                               ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python314\Lib\unittest\mock.py", line 1176, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python314\Lib\unittest\mock.py", line 1180, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python314\Lib\unittest\mock.py", line 1241, in _execute_mock_call
+    raise effect
+RuntimeError: boom
+2026-12-07 07:21:17 | WARNING  | shadowrecon.ip_intel | ipapi.co lookup failed for 8.8.8.8: network down
+2026-12-07 07:21:17 | WARNING  | shadowrecon.ip_intel | ipwho.is lookup failed for 8.8.8.8: network down
+2026-12-07 07:21:17 | WARNING  | shadowrecon.ssl_analyzer | SSL connection failed for example.com:443 - refused
+2026-12-07 07:21:17 | ERROR    | shadowrecon.scanner | Step 2. IP Intelligence failed: boom
+Traceback (most recent call last):
+  File "C:\Users\User\OneDrive\Documents\ShadowRecon OSINT\shadowrecon\core\scanner.py", line 98, in run_full_recon
+    res = fn()
+  File "C:\Users\User\OneDrive\Documents\ShadowRecon OSINT\shadowrecon\core\scanner.py", line 70, in <lambda>
+    ("2. IP Intelligence", "ip_intel", lambda: analyze_ip(host, config=config)),
+                                               ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python314\Lib\unittest\mock.py", line 1176, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python314\Lib\unittest\mock.py", line 1180, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python314\Lib\unittest\mock.py", line 1241, in _execute_mock_call
+    raise effect
+RuntimeError: boom

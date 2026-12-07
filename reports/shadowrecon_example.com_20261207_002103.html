@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShadowRecon OSINT Report - example.com</title>
+  <style>
+    body { font-family: Segoe UI, Roboto, Arial, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 24px; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 20px; margin-bottom: 20px; }
+    h1, h2, h3 { color: #38bdf8; margin-top: 0; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 4px; font-weight: bold; font-size: 0.85rem; }
+    .risk-high { background: #dc2626; color: #fff; }
+    .risk-medium { background: #d97706; color: #fff; }
+    .risk-low { background: #0284c7; color: #fff; }
+    .risk-info { background: #475569; color: #fff; }
+    pre { background: #020617; padding: 12px; border-radius: 6px; overflow-x: auto; font-size: 0.85rem; color: #cbd5e1; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>ShadowRecon OSINT - Security &amp; Recon Report</h1>
+      <p><strong>Target:</strong> example.com</p>
+      <p><strong>Generated (UTC):</strong> 2026-12-07 00:21:03 UTC</p>
+      <p><strong>Overall Risk Level:</strong>
+        <span class="badge risk-info">INFO</span>
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Findings (0)</h2>
+      
+      <p>Tidak ada temuan signifikan yang terdeteksi.</p>
+      
+    </div>
+
+    <div class="card">
+      <h2>Security Recommendations</h2>
+      <ul>
+        
+        <li>Pertahankan pemantauan berkala dan patch keamanan secara rutin.</li>
+        
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Module Results</h2>
+      
+      <h3>target_validation</h3>
+      <pre>{
+  "data": {
+    "host": "example.com",
+    "normalized": "example.com",
+    "raw": "example.com",
+    "type": "domain"
+  },
+  "errors": [],
+  "findings": [],
+  "status": "ok"
+}</pre>
+      
+      <h3>ip_intel</h3>
+      <pre>{
+  "data": {},
+  "errors": [
+    "boom"
+  ],
+  "findings": [],
+  "module": "ip_intel",
+  "status": "error",
+  "target": "example.com"
+}</pre>
+      
+      <h3>domain_intel</h3>
+      <pre>{
+  "data": {},
+  "errors": [],
+  "findings": [],
+  "status": "ok"
+}</pre>
+      
+      <h3>dns_lookup</h3>
+      <pre>{
+  "data": {
+    "records": {}
+  },
+  "errors": [],
+  "findings": [],
+  "status": "ok"
+}</pre>
+      
+      <h3>subdomain</h3>
+      <pre>{
+  "data": {},
+  "errors": [],
+  "findings": [],
+  "status": "ok"
+}</pre>
+      
+      <h3>http_analyzer</h3>
+      <pre>{
+  "data": {
+    "security_headers": {}
+  },
+  "errors": [],
+  "findings": [],
+  "status": "ok"
+}</pre>
+      
+      <h3>tech_detector</h3>
+      <pre>{
+  "data": {},
+  "errors": [],
+  "findings": [],
+  "status": "ok"
+}</pre>
+      
+      <h3>ssl_analyzer</h3>
+      <pre>{
+  "data": {},
+  "errors": [],
+  "findings": [],
+  "status": "ok"
+}</pre>
+      
+      <h3>security_headers</h3>
+      <pre>{
+  "data": {
+    "security_headers": {}
+  },
+  "errors": [
+    "Data HTTP tidak tersedia untuk analisis header."
+  ],
+  "findings": [],
+  "module": "security_headers",
+  "status": "skipped",
+  "target": "example.com"
+}</pre>
+      
+    </div>
+  </div>
+</body>
+</html>
